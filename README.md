@@ -25,6 +25,7 @@ the same model. Everything, including the provers, is written in Python.
 - [Parameters](#parameters)
 - [Running time](#running-time)
 - [Outputs](#outputs)
+- [License](#license)
 
 ## Folders
 
@@ -186,3 +187,7 @@ Results are JSON files, plus a PDF report for the main runs.
   variant's folder (`results` when 55 queries are used).
 
 These folders, the dataset and the SNARK keys are listed in `.gitignore`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
