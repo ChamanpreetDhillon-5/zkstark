@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+# dataset and cached split
+FL/plain_fl/data/*
+!FL/plain_fl/data/.gitkeep
+
+# run outputs
+results/
+results_s*/
+work/
+snark/keys/
+snark/keys_commit/
+snark/0_percent_byzantine/
+snark/30_percent_byzantine/
+stark/**/all_honest/
+stark/**/30_percent_byzantine/
